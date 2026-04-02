@@ -37,7 +37,7 @@ I have only tested ONTROLLER. For other controller you are free to contribute to
 
 ## ONTROLLER
 
-A eternal thanks to Nairobi, who has done incredible work.
+A eternal thanks to Nyairobi, who has done incredible work.
 
 The original DLL has an issue that prevents the WAD LEDs from working. This is due to a limitation of SDDT on Linux. To fix this issue, I have forced the WAD LEDs to a solid pink color. If you want to change this, open `led.c` and modify the RGB values. You can find more information in the `README`.
 
