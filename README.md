@@ -84,4 +84,4 @@ I don't have one, I can't help to make it work. You’re welcome to contribute t
 
 ---
 
-Now just enjoy Ongeki o/
+Now just enjoy SDDT o/
