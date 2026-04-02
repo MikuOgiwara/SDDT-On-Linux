@@ -8,7 +8,7 @@ SDDT is a really easy game to set up and run on Linux using Wine and some layers
 Start by setting up your game like on Windows. (If you don't know how to do it, read [this tutorial](https://two-torial.maimaidxprism.plus/games/sega/ongeki/refresh/setup/))
 
 ## Required mods
-You can find them on https://www.rainycolor.org/package/
+You can find them on https://www.rainycolor.org/package/ or https://gitea.tendokyu.moe/akanyan/mu3-mods .
 
 - DisableEncryption  
 - ExclusiveAudio  
@@ -37,10 +37,12 @@ I have only tested ONTROLLER. For other controller you are free to contribute to
 
 ## ONTROLLER
 
+A eternal thanks to Nairobi, who has done incredible work.
+
+The original DLL has an issue that prevents the WAD LEDs from working. This is due to a limitation of SDDT on Linux. To fix this issue, I have forced the WAD LEDs to a solid pink color. If you want to change this, open `led.c` and modify the RGB values. You can find more information in the `README`.
+
 Go to:  
 https://github.com/MikuOgiwara/brutally-simple-ontroller-driver
-
-**Read the README first. This is a fork made by me with a solid color and a precompiled DLL.**
 
 Download `mu3io_bsod.dll` and `mu3io_bsod.so`.
 
